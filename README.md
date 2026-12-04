@@ -1,1 +1,1 @@
-2nd Year Microprocessors game project developed using C
+2nd Year Microprocessors game project programmed using C
